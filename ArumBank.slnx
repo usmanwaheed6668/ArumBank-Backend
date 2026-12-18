@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ArumBank.API/ArumBank.API.csproj" />
+    <Project Path="src/ArumBank.Application/ArumBank.Application.csproj" />
+    <Project Path="src/ArumBank.Domain/ArumBank.Domain.csproj" />
+    <Project Path="src/ArumBank.Infrastructure/ArumBank.Infrastructure.csproj" />
+  </Folder>
+</Solution>
